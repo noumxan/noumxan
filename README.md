@@ -48,6 +48,17 @@ class Noumaan:
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+#### 🧹 [erasure](https://github.com/noumxan/erasure) · [live app ↗](https://noumxan.github.io/erasure/) &nbsp; <img src="https://img.shields.io/badge/open%20source-MIT-7cf2c4?style=flat-square" /> <img src="https://img.shields.io/github/actions/workflow/status/noumxan/erasure/ci.yml?branch=main&style=flat-square&label=tests" />
+**Take your data back.** Open-source web app + CLI for using your GDPR rights: find a company's privacy contact, generate erasure (Art. 17) and access (Art. 15) requests, track the legal one-month deadline the way the ICO calculates it, and audit the company's reply with an explainable rules engine. Local-first: no server, no account, nothing leaves your device.
+
+🧪 34 tests in CI across Python 3.11–3.13 and Node · the Python and JS audit engines run against shared test cases so they can't drift apart · contributions welcome, see the [`good first issue`](https://github.com/noumxan/erasure/labels/good%20first%20issue) labels
+<br/>`Python` `JavaScript` `GDPR` `Privacy` `GitHub Actions`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### 👻 [Ghost Data Deletion Audit](https://github.com/noumxan/ghost-data-deletion-audit)
