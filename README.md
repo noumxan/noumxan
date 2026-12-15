@@ -6,7 +6,7 @@
 <!-- Typing animation -->
 <p align="center">
   <a href="https://noumaan.site">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=Final-year+CS+%40+Birmingham+City+University;Ex-IT+Automation+Analyst+%40+MSD+Animal+Health;225th+of+4%2C094+in+HackerRank+Orchestrate;Hackathon+winner+%C2%B7+FIS+%26+UKFinnovator;Building+privacy+%2B+AI+tools+that+ship" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=Final-year+CS+%40+Birmingham+City+University;Ex-IT+Automation+Analyst+%40+MSD+Animal+Health;%231+in+the+UK+%C2%B7+HackerRank+Orchestrate+(Dec+%2726);Hackathon+winner+%C2%B7+FIS+%26+UKFinnovator;Building+privacy+%2B+AI+tools+that+ship" alt="Typing SVG" />
   </a>
 </p>
 
@@ -38,7 +38,7 @@ class Noumaan:
 ```
 
 - 🏢 Spent a year automating enterprise IT for a **global colleague base** at MSD (Merck & Co.)
-- 🏆 Hackathon regular: **1st place** at FIS (Digital Wallets) and UKFinnovator, **225th / 4,094** in HackerRank Orchestrate
+- 🏆 Hackathon regular: **#1 in the UK and global top 10** in HackerRank Orchestrate (Dec 2026), **1st place** at FIS (Digital Wallets) and UKFinnovator, **225th / 4,094** in an earlier Orchestrate edition
 - 🔐 Certified in Ethical Hacking, Cyber Threat Management, Data Science and IIBA Business Analysis
 - 🎥 Off the keyboard: travel & hiking cinematography
 
@@ -47,6 +47,17 @@ class Noumaan:
 ### 🚀 Featured projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+#### 🎯 [AdVerdict](https://github.com/noumxan/adverdict) &nbsp; <img src="https://img.shields.io/badge/%231%20in%20UK-HackerRank%20Orchestrate-2ec866?style=flat-square" /> <img src="https://img.shields.io/badge/global-top%2010-36bcf7?style=flat-square" /> <img src="https://img.shields.io/badge/open%20source-MIT-7cf2c4?style=flat-square" />
+**Where should the next ad dollar go?** An evidence-grounded AI agent that decides which ads to fund, in which placements and for how much, and explains exactly why. The LLM reads the request, signed contract terms and the actual images and video frames; a deterministic engine does all the maths (cutoff-safe metrics, caps, exact search over signed booking options), so the model can never output a number the code didn't compute. A verifier sends bad plans back for repair, and a separate evaluator that shares no code with the agent tries to break every answer.
+
+📈 **497 PASS · 3 WARN · 0 FAIL** on 500 scored requests (up from 382 / 106 / 12 after hardening) · all 37 worked examples matched · evaluator catches **49/49** mutation types · 38 tests
+<br/>`Python` `Anthropic API` `Agents` `Multimodal` `LLM evals` `Optimisation`
+
+</td>
+</tr>
 <tr>
 <td colspan="2" valign="top">
 
