@@ -5,13 +5,13 @@
 
 <!-- Typing animation -->
 <p align="center">
-  <a href="https://noumaan.site">
+  <a href="https://noumaan.vercel.app/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=Final-year+CS+%40+Birmingham+City+University;Ex-IT+Automation+Analyst+%40+MSD+Animal+Health;11th+of+4%2C400%2B+%C2%B7+%231+in+UK+%C2%B7+HackerRank+Orchestrate;Hackathon+winner+%C2%B7+FIS+%26+UKFinnovator;Building+privacy+%2B+AI+tools+that+ship" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://noumaan.site"><img src="https://img.shields.io/badge/Portfolio-noumaan.site-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://noumaan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-noumaan.site-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/noumaan-syed/"><img src="https://img.shields.io/badge/LinkedIn-noumaan--syed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://devpost.com/noumxan"><img src="https://img.shields.io/badge/Devpost-noumxan-003E54?style=for-the-badge&logo=devpost&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Based%20in-Birmingham%2C%20UK-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white" />
